@@ -1,0 +1,1 @@
+© 2017 by Amriel Simone | Amriel.com
